@@ -84,6 +84,8 @@ Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y 
 ::: {.snuc-table}
 | Fecha | Presenta | Tema | Lugar |
 |---|-----|--------|----|
+| 22 de diciembre | Diego Gómez-Zará (University of Notre Dame, presentación invitada) | Teaming up: How Technologies and Networks can support us to assemble more effective teams | Instituto de Sociología |
+| 9 de octubre | Valquiria Ramos | – | Instituto de Sociología |
 | 23 de septiembre | Matías Montero | Redes y disparidades de género en las carreras de investigadores en Educación de América Latina | Instituto de Sociología |
 | 19 de agosto | Daniel Trujillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Instituto de Sociología |
 | 13 de agosto | Alberto Durán | Redes de élites | Escuela de Gobierno |
