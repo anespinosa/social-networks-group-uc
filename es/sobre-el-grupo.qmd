@@ -64,7 +64,7 @@ Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y 
 |---|-----|--------|----|
 | 16 de diciembre | Daniel Toro | Redes de dependencia hidroeconómica: escasez, cambio climático y vínculos ocultos en la Toscana, Italia | Instituto de Sociología |
 | 2 de diciembre | Valquiria Ramos | – | College UC |
-| 18 de noviembre | Naim Bro (Escuela de Gobierno, Universidad Adolfo Ibáñez, presentación invitada) | Graph-Based Ideal Points, con Andrés Abeliuk y Jorge Fábrega (Seminario de Ciencias Sociales Computacionales) | Instituto de Sociología |
+| 18 de noviembre | Naim Bro (Escuela de Gobierno, Universidad Adolfo Ibáñez, presentación invitada) | Graph-Based Ideal Points, con Andrés Abeliuk y Jorge Fábrega (Seminario de Ciencias Sociales Computacionales) | Facultad de Ciencias Sociales |
 | 4 de noviembre | Gonzalo Torres | – | Facultad de Ciencias Sociales |
 | 28 de octubre | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (invitada, egolab-GRAFO, Universitat Autònoma de Barcelona) | – | Facultad de Ciencias Sociales |
 | 21 de octubre | M. Ignacia Devia | – | College UC |
@@ -87,7 +87,7 @@ Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y 
 | 22 de diciembre | Diego Gómez-Zará (University of Notre Dame, presentación invitada) | Teaming up: How Technologies and Networks can support us to assemble more effective teams | Instituto de Sociología |
 | 23 de octubre | Diego Caro | Propuesta de investigación doctoral | College UC |
 | 9 de octubre | Valquiria Ramos | – | Instituto de Sociología |
-| 23 de septiembre | Matías Montero | Redes y disparidades de género en las carreras de investigadores en Educación de América Latina | Instituto de Sociología |
+| 7 de octubre | Matías Montero | Redes y disparidades de género en las carreras de investigadores en Educación de América Latina | Instituto de Sociología |
 | 4 de septiembre | Alejandro Espinosa-Rada | – | Instituto de Sociología |
 | 21 de agosto | Alberto Durán | Élites y el Banco Central: avances de una investigación dirigida por Ignacio Schiappacasse (Universidad Central) | Escuela de Gobierno |
 | 19 de agosto | Daniel Trugillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Instituto de Sociología |
@@ -96,6 +96,7 @@ Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y 
 | 3 de junio | Daniel Toro | Redes neuronales de grafos: una introducción a su funcionamiento y usos | Instituto de Sociología |
 | 27 de mayo | Vicente Espinoza, Gabriel Otero, Diego Palacios | Seminario: Análisis de Redes Sociales en Chile, con CHISOCNET y Universidad Mayor | Facultad de Ciencias Sociales |
 | 13 de mayo | Roberto Cantillán | Redes valuadas, proyecciones y utilidad sustantiva | Instituto de Sociología |
+| 15 de abril | Chiara Broccatelli (Universitat Autònoma de Barcelona, presentación invitada) | Conexiones que sanan: redes multinivel para transformar la salud pública y comunitaria | Instituto de Sociología |
 | 26 de marzo | José Luis Molina (Universitat Autònoma de Barcelona, presentación invitada) | Corredores migratorios, identidades locales: reflexiones desde el terreno (charla y encuentro con el grupo) | Auditorio Juan de Castro, Escuela de Psicología |
 :::
 

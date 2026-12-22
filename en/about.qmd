@@ -64,7 +64,7 @@ Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on W
 |---|-----|--------|----|
 | 16 December | Daniel Toro | Hydro-economic dependency networks: scarcity, climate change, and hidden ties in Tuscany, Italy | Institute of Sociology |
 | 2 December | Valquiria Ramos | – | College UC |
-| 18 November | Naim Bro (guest, School of Government, Universidad Adolfo Ibáñez) | Graph-Based Ideal Points, with Andrés Abeliuk and Jorge Fábrega (Computational Social Science Seminar) | Institute of Sociology |
+| 18 November | Naim Bro (guest, School of Government, Universidad Adolfo Ibáñez) | Graph-Based Ideal Points, with Andrés Abeliuk and Jorge Fábrega (Computational Social Science Seminar) | Faculty of Social Sciences |
 | 4 November | Gonzalo Torres | – | Faculty of Social Sciences |
 | 28 October | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (guest, egolab-GRAFO, Universitat Autònoma de Barcelona) | – | Faculty of Social Sciences |
 | 21 October | M. Ignacia Devia | – | College UC |
@@ -87,7 +87,7 @@ Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on W
 | 22 December | Diego Gómez-Zará (guest, University of Notre Dame) | Teaming up: How Technologies and Networks can support us to assemble more effective teams | Institute of Sociology |
 | 23 October | Diego Caro | Doctoral research proposal | College UC |
 | 9 October | Valquiria Ramos | – | Institute of Sociology |
-| 23 September | Matías Montero | Networks and gender disparities in the careers of education researchers in Latin America | Institute of Sociology |
+| 7 October | Matías Montero | Networks and gender disparities in the careers of education researchers in Latin America | Institute of Sociology |
 | 4 September | Alejandro Espinosa-Rada | – | Institute of Sociology |
 | 21 August | Alberto Durán | Elites and the Central Bank: progress on a study led by Ignacio Schiappacasse (Universidad Central) | School of Government |
 | 19 August | Daniel Trugillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Institute of Sociology |
@@ -96,6 +96,7 @@ Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on W
 | 3 June | Daniel Toro | Graph neural networks: an introduction to how they work and their uses | Institute of Sociology |
 | 27 May | Vicente Espinoza, Gabriel Otero, Diego Palacios | Seminar: Social Network Analysis in Chile, with CHISOCNET and Universidad Mayor | Faculty of Social Sciences |
 | 13 May | Roberto Cantillán | Valued networks, projections, and substantive usefulness | Institute of Sociology |
+| 15 April | Chiara Broccatelli (guest, Universitat Autònoma de Barcelona) | Connections that heal: multilevel networks to transform public and community health | Institute of Sociology |
 | 26 March | José Luis Molina (guest, Universitat Autònoma de Barcelona) | Migration corridors, local identities: reflections from the field (talk and meeting with the group) | Auditorio Juan de Castro, School of Psychology |
 :::
 
