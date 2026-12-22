@@ -57,6 +57,7 @@ jobs:
           (cd en && quarto render)
           (cd es && quarto render)
           cp root-index.html _site/index.html
+          python3 shared/seo.py
 
       - uses: actions/upload-pages-artifact@v3
         with:

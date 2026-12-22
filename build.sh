@@ -39,5 +39,6 @@ cp shared/img/*-network.svg es/img/
 (cd en && quarto render && rm -f _quarto_internal_scss_error.scss)
 (cd es && quarto render && rm -f _quarto_internal_scss_error.scss)
 cp root-index.html _site/index.html
+python3 shared/seo.py
 
 echo "Built site at $(pwd)/_site — open _site/index.html to preview."
