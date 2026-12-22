@@ -44,7 +44,7 @@ Análisis de redes y diagnósticos estratégicos para organizaciones, gobierno y
 
 ## Cómo Trabajamos
 
-Redes Sociales – UC es un espacio colaborativo para investigadores que trabajan desde la perspectiva de redes. Nos reunimos cada dos semanas en el Campus San Joaquín de la Pontificia Universidad Católica de Chile para discutir los desafíos teóricos y metodológicos de investigaciones en curso, y para apoyar el desarrollo del trabajo de cada integrante. La organización de las reuniones rota entre el Instituto de Sociología, la Escuela de Gobierno y College UC.
+Redes Sociales – UC es un espacio colaborativo para investigadores que trabajan desde la perspectiva de redes. El grupo se reúne desde noviembre de 2024. Nos reunimos cada dos semanas en el Campus San Joaquín de la Pontificia Universidad Católica de Chile para discutir los desafíos teóricos y metodológicos de investigaciones en curso, y para apoyar el desarrollo del trabajo de cada integrante. La organización de las reuniones rota entre el Instituto de Sociología, la Escuela de Gobierno y College UC.
 
 <div class="snuc-gallery two">
 <figure><a href="img/photos/meeting-session.jpg"><img src="img/photos/meeting-session.jpg" alt="Integrantes del grupo alrededor de una mesa de reuniones, siguiendo una presentación en pantalla" width="1200" height="1600" loading="lazy"></a><figcaption>Reunión regular del grupo.</figcaption></figure>
@@ -77,6 +77,21 @@ Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y 
 | 28 de abril | Daniel Toro | Instituto de Sociología |
 | 14 de abril | Roberto Cantillán | College UC |
 | 31 de marzo | Karina Arias | Escuela de Gobierno |
+:::
+
+## Reuniones 2025
+
+::: {.snuc-table}
+| Fecha | Presenta | Tema | Lugar |
+|---|-----|--------|----|
+| 23 de septiembre | Matías Montero | Redes y disparidades de género en las carreras de investigadores en Educación de América Latina | Instituto de Sociología |
+| 19 de agosto | Daniel Trujillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Instituto de Sociología |
+| 13 de agosto | Alberto Durán | Redes de élites | Escuela de Gobierno |
+| 29 de julio | Daniel Trujillo Martins Fontes | Sesión inicial del segundo semestre | Instituto de Sociología |
+| 17 de junio | Karina Arias | Proyecto Fondecyt | Instituto de Sociología |
+| 3 de junio | Daniel Toro | Redes neuronales de grafos: una introducción a su funcionamiento y usos | Instituto de Sociología |
+| 27 de mayo | Vicente Espinoza, Gabriel Otero, Diego Palacios | Seminario: Análisis de Redes Sociales en Chile, con CHISOCNET y Universidad Mayor | Facultad de Ciencias Sociales |
+| 13 de mayo | Roberto Cantillán | Redes valuadas, proyecciones y utilidad sustantiva | Instituto de Sociología |
 :::
 
 ## Nuestra Alianza

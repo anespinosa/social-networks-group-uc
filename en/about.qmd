@@ -44,7 +44,7 @@ Network analysis and strategic diagnostics for organizations, government, and ci
 
 ## How We Work
 
-Social Networks – UC is a collaborative space for researchers working from a network perspective. We meet every other week at the San Joaquín Campus of the Pontificia Universidad Católica de Chile to discuss the theoretical and methodological challenges of ongoing research, and to support the development of each member's work. The Institute of Sociology, the School of Government, and College UC take turns organizing the meetings.
+Social Networks – UC is a collaborative space for researchers working from a network perspective. The group has met since November 2024. We meet every other week at the San Joaquín Campus of the Pontificia Universidad Católica de Chile to discuss the theoretical and methodological challenges of ongoing research, and to support the development of each member's work. The Institute of Sociology, the School of Government, and College UC take turns organizing the meetings.
 
 <div class="snuc-gallery two">
 <figure><a href="img/photos/meeting-session.jpg"><img src="img/photos/meeting-session.jpg" alt="Group members around a meeting table, following a presentation on a wall screen" width="1200" height="1600" loading="lazy"></a><figcaption>A regular group meeting.</figcaption></figure>
@@ -77,6 +77,21 @@ Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on W
 | 28 April | Daniel Toro | Institute of Sociology |
 | 14 April | Roberto Cantillán | College UC |
 | 31 March | Karina Arias | School of Government |
+:::
+
+## 2025 Meetings
+
+::: {.snuc-table}
+| Date | Presenter | Topic | Venue |
+|---|-----|--------|----|
+| 23 September | Matías Montero | Networks and gender disparities in the careers of education researchers in Latin America | Institute of Sociology |
+| 19 August | Daniel Trujillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Institute of Sociology |
+| 13 August | Alberto Durán | Elite networks | School of Government |
+| 29 July | Daniel Trujillo Martins Fontes | Opening session of the second semester | Institute of Sociology |
+| 17 June | Karina Arias | Fondecyt project | Institute of Sociology |
+| 3 June | Daniel Toro | Graph neural networks: an introduction to how they work and their uses | Institute of Sociology |
+| 27 May | Vicente Espinoza, Gabriel Otero, Diego Palacios | Seminar: Social Network Analysis in Chile, with CHISOCNET and Universidad Mayor | Faculty of Social Sciences |
+| 13 May | Roberto Cantillán | Valued networks, projections, and substantive usefulness | Institute of Sociology |
 :::
 
 ## Our Alliance
