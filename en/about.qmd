@@ -88,9 +88,9 @@ Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on W
 | 23 October | Diego Caro | Doctoral research proposal | College UC |
 | 9 October | Valquiria Ramos | – | Institute of Sociology |
 | 23 September | Matías Montero | Networks and gender disparities in the careers of education researchers in Latin America | Institute of Sociology |
-| 19 August | Daniel Trujillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Institute of Sociology |
+| 19 August | Daniel Trugillo Martins Fontes | Socio-epistemic networks and constellation of practice: Fragmentation and connectivity in Brazilian Physics Education research community | Institute of Sociology |
 | 13 August | Alberto Durán | Elite networks | School of Government |
-| 29 July | Daniel Trujillo Martins Fontes | Opening session of the second semester | Institute of Sociology |
+| 29 July | Daniel Trugillo Martins Fontes | Mapping missing ties: Forbidden triads and the boundaries of participation in scientific ego-networks | Institute of Sociology |
 | 17 June | Karina Arias | Fondecyt project | Institute of Sociology |
 | 3 June | Daniel Toro | Graph neural networks: an introduction to how they work and their uses | Institute of Sociology |
 | 27 May | Vicente Espinoza, Gabriel Otero, Diego Palacios | Seminar: Social Network Analysis in Chile, with CHISOCNET and Universidad Mayor | Faculty of Social Sciences |
