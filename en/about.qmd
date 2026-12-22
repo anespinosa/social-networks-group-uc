@@ -60,23 +60,23 @@ Our members span faculty, doctoral and master's students, postdoctoral researche
 Meetings were held on Tuesdays from 4:30 to 6 pm in the first semester, and on Wednesdays at 3 pm in the second.
 
 ::: {.snuc-table}
-| Date | Presenter | Venue |
-|---|---|---|
-| 16 December | Daniel Toro | Institute of Sociology |
-| 2 December | Valquiria Ramos | College UC |
-| 18 November | Roberto Cantillán | School of Government |
-| 4 November | Gonzalo Torres | Faculty of Social Sciences |
-| 28 October | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (guest, egolab-GRAFO, Universitat Autònoma de Barcelona) | Faculty of Social Sciences |
-| 21 October | M. Ignacia Devia | College UC |
-| 7 October | Roberto Cantillán | School of Government |
-| 23 September | Diego Caro | Institute of Sociology |
-| 9 September | Lorenzo Vives | College UC |
-| 26 August | Trajan Pirkovic | School of Government |
-| 26 May | Trajan Pirkovic | College UC |
-| 12 May | Diego Caro | School of Government |
-| 28 April | Daniel Toro | Institute of Sociology |
-| 14 April | Roberto Cantillán | College UC |
-| 31 March | Karina Arias | School of Government |
+| Date | Presenter | Topic | Venue |
+|---|-----|--------|----|
+| 16 December | Daniel Toro | Hydro-economic dependency networks: scarcity, climate change, and hidden ties in Tuscany, Italy | Institute of Sociology |
+| 2 December | Valquiria Ramos | – | College UC |
+| 18 November | Roberto Cantillán | – | School of Government |
+| 4 November | Gonzalo Torres | – | Faculty of Social Sciences |
+| 28 October | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (guest, egolab-GRAFO, Universitat Autònoma de Barcelona) | – | Faculty of Social Sciences |
+| 21 October | M. Ignacia Devia | – | College UC |
+| 7 October | Roberto Cantillán | – | School of Government |
+| 23 September | Diego Caro | – | Institute of Sociology |
+| 9 September | Lorenzo Vives | – | College UC |
+| 26 August | Trajan Pirkovic | – | School of Government |
+| 26 May | Trajan Pirkovic | – | College UC |
+| 12 May | Diego Caro | – | School of Government |
+| 28 April | Daniel Toro | – | Institute of Sociology |
+| 14 April | Roberto Cantillán | – | College UC |
+| 31 March | Karina Arias | – | School of Government |
 :::
 
 ## 2025 Meetings

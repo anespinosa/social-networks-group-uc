@@ -60,23 +60,23 @@ Nuestros miembros incluyen académicos, estudiantes de doctorado y magíster, in
 Las reuniones se realizaron los martes de 16:30 a 18:00 en el primer semestre y los miércoles a las 15:00 en el segundo.
 
 ::: {.snuc-table}
-| Fecha | Presenta | Lugar |
-|---|---|---|
-| 16 de diciembre | Daniel Toro | Instituto de Sociología |
-| 2 de diciembre | Valquiria Ramos | College UC |
-| 18 de noviembre | Roberto Cantillán | Escuela de Gobierno |
-| 4 de noviembre | Gonzalo Torres | Facultad de Ciencias Sociales |
-| 28 de octubre | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (invitada, egolab-GRAFO, Universitat Autònoma de Barcelona) | Facultad de Ciencias Sociales |
-| 21 de octubre | M. Ignacia Devia | College UC |
-| 7 de octubre | Roberto Cantillán | Escuela de Gobierno |
-| 23 de septiembre | Diego Caro | Instituto de Sociología |
-| 9 de septiembre | Lorenzo Vives | College UC |
-| 26 de agosto | Trajan Pirkovic | Escuela de Gobierno |
-| 26 de mayo | Trajan Pirkovic | College UC |
-| 12 de mayo | Diego Caro | Escuela de Gobierno |
-| 28 de abril | Daniel Toro | Instituto de Sociología |
-| 14 de abril | Roberto Cantillán | College UC |
-| 31 de marzo | Karina Arias | Escuela de Gobierno |
+| Fecha | Presenta | Tema | Lugar |
+|---|-----|--------|----|
+| 16 de diciembre | Daniel Toro | Redes de dependencia hidroeconómica: escasez, cambio climático y vínculos ocultos en la Toscana, Italia | Instituto de Sociología |
+| 2 de diciembre | Valquiria Ramos | – | College UC |
+| 18 de noviembre | Roberto Cantillán | – | Escuela de Gobierno |
+| 4 de noviembre | Gonzalo Torres | – | Facultad de Ciencias Sociales |
+| 28 de octubre | [Rosario Fernández Peña](https://portalrecerca.uab.cat/es/persons/rosario-fernandez-pe%C3%B1a/) (invitada, egolab-GRAFO, Universitat Autònoma de Barcelona) | – | Facultad de Ciencias Sociales |
+| 21 de octubre | M. Ignacia Devia | – | College UC |
+| 7 de octubre | Roberto Cantillán | – | Escuela de Gobierno |
+| 23 de septiembre | Diego Caro | – | Instituto de Sociología |
+| 9 de septiembre | Lorenzo Vives | – | College UC |
+| 26 de agosto | Trajan Pirkovic | – | Escuela de Gobierno |
+| 26 de mayo | Trajan Pirkovic | – | College UC |
+| 12 de mayo | Diego Caro | – | Escuela de Gobierno |
+| 28 de abril | Daniel Toro | – | Instituto de Sociología |
+| 14 de abril | Roberto Cantillán | – | College UC |
+| 31 de marzo | Karina Arias | – | Escuela de Gobierno |
 :::
 
 ## Reuniones 2025
