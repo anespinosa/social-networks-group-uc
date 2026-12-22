@@ -672,6 +672,8 @@ h4{
   transition: transform .35s ease;
 }
 .snuc-gallery figure.wide img{ aspect-ratio: 16 / 9; }
+/* Event posters are 4:5 portraits: show them whole. */
+.snuc-gallery.posters img{ aspect-ratio: 4 / 5; }
 .snuc-gallery a:hover img,
 .snuc-gallery a:focus-visible img{ transform: scale(1.03); }
 .snuc-gallery figcaption{

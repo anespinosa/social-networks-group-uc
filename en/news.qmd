@@ -44,5 +44,34 @@ subtitle: "Events, seminars, and announcements from the group"
 <figure><a href="img/photos/seminar-2026-panel.jpg"><img src="img/photos/seminar-2026-panel.jpg" alt="A speaker presenting a talk on mandated collaboration networks in metropolitan air-quality governance" width="1200" height="1600" loading="lazy"></a><figcaption>Panel talk on collaboration networks in metropolitan air-quality governance.</figcaption></figure>
 <figure><a href="img/photos/seminar-2026-chisocnet.jpg"><img src="img/photos/seminar-2026-chisocnet.jpg" alt="ChiSocNet banner at the seminar room entrance, with attendees following a presentation" width="1280" height="720" loading="lazy"></a><figcaption>ChiSocNet hosted the seminar.</figcaption></figure>
 </div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2026-seminar-1.jpg"><img src="img/photos/poster-2026-seminar-1.jpg" alt="Poster of the Social Network Science Research Seminar, Wednesday 12 August" width="1080" height="1350" loading="lazy"></a><figcaption>Seminar poster (in Spanish).</figcaption></figure>
+<figure><a href="img/photos/poster-2026-seminar-2.jpg"><img src="img/photos/poster-2026-seminar-2.jpg" alt="Seminar programme with the talks of the two panels" width="1080" height="1350" loading="lazy"></a><figcaption>Programme with the eight talks.</figcaption></figure>
+</div>
+</div>
+
+<div class="snuc-project">
+<div class="proj-meta"><span class="grant">Seminar · 22 December 2025</span><h3>Teaming Up: Diego Gómez-Zará</h3></div>
+<div class="proj-body">
+<p class="desc">Diego Gómez-Zará, Assistant Professor at the University of Notre Dame, gave the talk “Teaming up: How Technologies and Networks can support us to assemble more effective teams” at the Institute of Sociology. Organized by the Social Networks Group – UC with ChiSocNet, the Institute of Sociology, College UC, the School of Government, and the Center for Research in Economics and Social Policy (CEAS) at Universidad Mayor.</p>
+<p class="investigators">Organizers: <span class="snuc-member">Alejandro Espinosa-Rada</span>, <span class="snuc-member">Karina Arias</span>, <span class="snuc-member">Daniela Luengo</span>, <span class="snuc-member">Francisca Ortiz Ruiz</span>.</p>
+</div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2025-gomez-zara-1.jpg"><img src="img/photos/poster-2025-gomez-zara-1.jpg" alt="Poster of Diego Gómez-Zará's seminar, 22 December, 3 pm, Institute of Sociology" width="1080" height="1350" loading="lazy"></a><figcaption>Seminar poster (in Spanish).</figcaption></figure>
+<figure><a href="img/photos/poster-2025-gomez-zara-2.jpg"><img src="img/photos/poster-2025-gomez-zara-2.jpg" alt="List of organizing institutions, including the Social Networks Group – UC" width="1080" height="1350" loading="lazy"></a><figcaption>Organizing institutions.</figcaption></figure>
+<figure><a href="img/photos/poster-2025-gomez-zara-3.jpg"><img src="img/photos/poster-2025-gomez-zara-3.jpg" alt="Portraits of the four organizers" width="1080" height="1350" loading="lazy"></a><figcaption>Organizers.</figcaption></figure>
+</div>
+</div>
+
+<div class="snuc-project">
+<div class="proj-meta"><span class="grant">Seminar · 27 May 2025</span><h3>Social Network Analysis in Chile</h3></div>
+<div class="proj-body">
+<p class="desc">Three talks on social network research in Chile: social capital and the production of social class inequality; classes, personal networks, and attitudinal change; and health, well-being, and inequality in adolescence. Organized by ChiSocNet, the Institute of Sociology, and CEAS, Universidad Mayor.</p>
+<p class="investigators">Speakers: <span class="snuc-member">Vicente Espinoza</span> (COES), <span class="snuc-member">Gabriel Otero</span> (Universidad Diego Portales), <span class="snuc-member">Diego Palacios</span> (Universidad Mayor).</p>
+</div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2025-seminar-chile-1.jpg"><img src="img/photos/poster-2025-seminar-chile-1.jpg" alt="Poster of the seminar Social Network Analysis in Chile, 27 May, San Joaquín campus" width="720" height="900" loading="lazy"></a><figcaption>Seminar poster (in Spanish).</figcaption></figure>
+<figure><a href="img/photos/poster-2025-seminar-chile-2.jpg"><img src="img/photos/poster-2025-seminar-chile-2.jpg" alt="Speakers and titles of the three talks" width="720" height="900" loading="lazy"></a><figcaption>Speakers and talks.</figcaption></figure>
+</div>
 </div>
 :::

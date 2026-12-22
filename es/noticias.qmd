@@ -44,5 +44,34 @@ subtitle: "Eventos, seminarios y anuncios del grupo"
 <figure><a href="img/photos/seminar-2026-panel.jpg"><img src="img/photos/seminar-2026-panel.jpg" alt="Una expositora presenta sobre redes de colaboración mandatada en la gobernanza metropolitana de la calidad del aire" width="1200" height="1600" loading="lazy"></a><figcaption>Ponencia sobre redes de colaboración en la gobernanza metropolitana de la calidad del aire.</figcaption></figure>
 <figure><a href="img/photos/seminar-2026-chisocnet.jpg"><img src="img/photos/seminar-2026-chisocnet.jpg" alt="Pendón de ChiSocNet en la entrada de la sala, con asistentes siguiendo una presentación" width="1280" height="720" loading="lazy"></a><figcaption>ChiSocNet organizó el seminario.</figcaption></figure>
 </div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2026-seminar-1.jpg"><img src="img/photos/poster-2026-seminar-1.jpg" alt="Afiche del Seminario de Investigación en Ciencia de Redes Sociales, miércoles 12 de agosto" width="1080" height="1350" loading="lazy"></a><figcaption>Afiche del seminario.</figcaption></figure>
+<figure><a href="img/photos/poster-2026-seminar-2.jpg"><img src="img/photos/poster-2026-seminar-2.jpg" alt="Programa del seminario con las ponencias de las dos mesas" width="1080" height="1350" loading="lazy"></a><figcaption>Programa con las ocho ponencias.</figcaption></figure>
+</div>
+</div>
+
+<div class="snuc-project">
+<div class="proj-meta"><span class="grant">Seminario · 22 de diciembre de 2025</span><h3>Teaming Up: Diego Gómez-Zará</h3></div>
+<div class="proj-body">
+<p class="desc">Diego Gómez-Zará, Assistant Professor de la University of Notre Dame, presentó “Teaming up: How Technologies and Networks can support us to assemble more effective teams” en el Instituto de Sociología. Organizado por el Grupo de Redes Sociales – UC junto a ChiSocNet, el Instituto de Sociología, College UC, la Escuela de Gobierno y el Centro de Investigación en Economía y Políticas Sociales (CEAS) de la Universidad Mayor.</p>
+<p class="investigators">Organización: <span class="snuc-member">Alejandro Espinosa-Rada</span>, <span class="snuc-member">Karina Arias</span>, <span class="snuc-member">Daniela Luengo</span>, <span class="snuc-member">Francisca Ortiz Ruiz</span>.</p>
+</div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2025-gomez-zara-1.jpg"><img src="img/photos/poster-2025-gomez-zara-1.jpg" alt="Afiche del seminario de Diego Gómez-Zará, 22 de diciembre, 15:00, Sociología UC" width="1080" height="1350" loading="lazy"></a><figcaption>Afiche del seminario.</figcaption></figure>
+<figure><a href="img/photos/poster-2025-gomez-zara-2.jpg"><img src="img/photos/poster-2025-gomez-zara-2.jpg" alt="Lista de instituciones organizadoras, entre ellas el Grupo de Redes Sociales UC" width="1080" height="1350" loading="lazy"></a><figcaption>Instituciones organizadoras.</figcaption></figure>
+<figure><a href="img/photos/poster-2025-gomez-zara-3.jpg"><img src="img/photos/poster-2025-gomez-zara-3.jpg" alt="Retratos de las cuatro personas a cargo de la organización" width="1080" height="1350" loading="lazy"></a><figcaption>Equipo organizador.</figcaption></figure>
+</div>
+</div>
+
+<div class="snuc-project">
+<div class="proj-meta"><span class="grant">Seminario · 27 de mayo de 2025</span><h3>Análisis de Redes Sociales en Chile</h3></div>
+<div class="proj-body">
+<p class="desc">Tres ponencias sobre investigación en redes sociales en Chile: capital social y producción de desigualdad de clases sociales; clases, redes personales y cambios actitudinales; y salud, bienestar y desigualdad en la adolescencia. Organizado por ChiSocNet, el Instituto de Sociología y CEAS, Universidad Mayor.</p>
+<p class="investigators">Presentaron: <span class="snuc-member">Vicente Espinoza</span> (COES), <span class="snuc-member">Gabriel Otero</span> (Universidad Diego Portales), <span class="snuc-member">Diego Palacios</span> (Universidad Mayor).</p>
+</div>
+<div class="snuc-gallery posters">
+<figure><a href="img/photos/poster-2025-seminar-chile-1.jpg"><img src="img/photos/poster-2025-seminar-chile-1.jpg" alt="Afiche del seminario Análisis de Redes Sociales en Chile, 27 de mayo, Campus San Joaquín" width="720" height="900" loading="lazy"></a><figcaption>Afiche del seminario.</figcaption></figure>
+<figure><a href="img/photos/poster-2025-seminar-chile-2.jpg"><img src="img/photos/poster-2025-seminar-chile-2.jpg" alt="Ponentes y títulos de las tres presentaciones" width="720" height="900" loading="lazy"></a><figcaption>Ponentes y presentaciones.</figcaption></figure>
+</div>
 </div>
 :::
