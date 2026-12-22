@@ -15,6 +15,15 @@ subtitle: "Eventos, seminarios y anuncios del grupo"
 
 ::: {.snuc-projects}
 <div class="snuc-project">
+<div class="proj-meta"><span class="grant">Próximo workshop · 18 y 19 de enero de 2027</span><h3>Workshop de Análisis de Redes Sociales</h3></div>
+<div class="proj-body">
+<p class="desc">El grupo está organizando un workshop de dos días para estudiantes de los Doctorados en Psicología y en Sociología de la UC, a solicitud de estudiantes de ambos programas. Aborda las ideas centrales del análisis de redes sociales, enfoques cuantitativos y cualitativos, ego-redes, descripción y visualización de redes en R, y una introducción a los modelos estadísticos, incluyendo modelos para redes que cambian en el tiempo (SAOM). No se requiere experiencia previa en análisis de redes.</p>
+<p class="investigators">Docentes: <span class="snuc-member">Francisca Ortiz Ruiz</span>, <span class="snuc-member">Daniela Luengo</span>, <span class="snuc-member">Karina Arias</span>, <span class="snuc-member">Alejandro Plaza</span>, <span class="snuc-member">Roberto Cantillán</span>, <span class="snuc-member">Alejandro Espinosa-Rada</span>.</p>
+<p><a href="https://anespinosa.github.io/workshop-redes-uc/">Programa e inscripciones (en español) →</a></p>
+</div>
+</div>
+
+<div class="snuc-project">
 <div class="proj-meta"><span class="grant">Llamado cerrado · 14 de agosto de 2026</span><h3>Beca Postdoctoral ANID FONDECYT 2027</h3></div>
 <div class="proj-body">
 <p class="desc">El grupo invitó a investigadores/as en etapas tempranas de su carrera a expresar su interés en postular a la Beca Postdoctoral ANID FONDECYT 2027 con el Grupo de Redes Sociales – UC como institución patrocinante, en áreas como análisis de redes sociales, modelos estadísticos de redes, sociología matemática, ciencia social computacional y desarrollo metodológico y de software para el análisis de redes. El llamado cerró el 14 de agosto de 2026.</p>

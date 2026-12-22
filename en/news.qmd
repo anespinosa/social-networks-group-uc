@@ -15,6 +15,15 @@ subtitle: "Events, seminars, and announcements from the group"
 
 ::: {.snuc-projects}
 <div class="snuc-project">
+<div class="proj-meta"><span class="grant">Upcoming workshop · 18–19 January 2027</span><h3>Social Network Analysis Workshop</h3></div>
+<div class="proj-body">
+<p class="desc">The group is organizing a two-day workshop for students in UC's doctoral programs in Psychology and Sociology, at their request. It covers the core ideas of social network analysis, quantitative and qualitative approaches, ego networks, describing and visualizing networks in R, and an introduction to statistical models, including models for networks that change over time (SAOM). No previous experience in network analysis is required.</p>
+<p class="investigators">Instructors: <span class="snuc-member">Francisca Ortiz Ruiz</span>, <span class="snuc-member">Daniela Luengo</span>, <span class="snuc-member">Karina Arias</span>, <span class="snuc-member">Alejandro Plaza</span>, <span class="snuc-member">Roberto Cantillán</span>, <span class="snuc-member">Alejandro Espinosa-Rada</span>.</p>
+<p><a href="https://anespinosa.github.io/workshop-redes-uc/">Program and registration (in Spanish) →</a></p>
+</div>
+</div>
+
+<div class="snuc-project">
 <div class="proj-meta"><span class="grant">Call closed · 14 August 2026</span><h3>ANID FONDECYT Postdoctoral Fellowship 2027</h3></div>
 <div class="proj-body">
 <p class="desc">The group invited expressions of interest from early-career researchers wishing to apply for the ANID FONDECYT Postdoctoral Fellowship 2027 with the Social Networks Group – UC as host institution, in areas including social network analysis, statistical network models, mathematical sociology, computational social science, and methodological and software development for network analysis. The call closed on 14 August 2026.</p>
